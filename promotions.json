@@ -1,0 +1,14 @@
+{
+    "items": [
+        {
+            "id": "discord-community",
+            "title": "Miejsce na Twoją reklamę! Skontaktuj się z @Miersetnik",
+            "image": "assets/promo-default.png",
+            "link": "https://discord.com/channels/865183769626279966/940688602667569202",
+            "startsAt": "2025-09-01T00:00:00Z",
+            "endsAt": "2025-10-31T23:59:59Z",
+            "alt": "Miejsce na Twoją reklamę. Kliknij, aby otworzyć Discorda. Zwróć się do gracza Miersetnik.",
+            "priority": 1
+        }
+    ]
+}
